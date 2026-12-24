@@ -154,7 +154,7 @@
   "funds": {
     "240022": {
       "name": "华宝资源优选混合A",
-      "rows": 3476,
+      "rows": 3477,
       "csv": "data/fund_240022.csv",
       "holdings": "data/fund_holdings/240022.json",
       "holdings_count": 10
@@ -168,14 +168,12 @@
     },
     "004320": {
       "name": "前海开源沪港深乐享生活",
-      "rows": 2331,
-      "csv": "data/fund_004320.csv",
-      "holdings": "data/fund_holdings/004320.json",
-      "holdings_count": 10
+      "rows": 2333,
+      "csv": "data/fund_004320.csv"
     },
     "015790": {
       "name": "永赢高端装备智选混合发起C",
-      "rows": 1051,
+      "rows": 1052,
       "csv": "data/fund_015790.csv",
       "holdings": "data/fund_holdings/015790.json",
       "holdings_count": 10
@@ -189,28 +187,28 @@
     },
     "012062": {
       "name": "富国全球消费精选混合QDII C",
-      "rows": 1279,
+      "rows": 1280,
       "csv": "data/fund_012062.csv",
       "holdings": "data/fund_holdings/012062.json",
       "holdings_count": 10
     },
     "000834": {
       "name": "大成纳斯达克100ETF联接QDII A",
-      "rows": 2912,
+      "rows": 2914,
       "csv": "data/fund_000834.csv"
     },
     "002611": {
       "name": "博时黄金ETF联接C",
-      "rows": 2574,
+      "rows": 2576,
       "csv": "data/fund_002611.csv"
     },
     "021532": {
       "name": "天弘半导体设备指数A",
-      "rows": 613,
+      "rows": 614,
       "csv": "data/fund_021532.csv",
       "holdings": "data/fund_holdings/021532.json",
       "holdings_count": 10
     }
   },
-  "updated": "2026-12-23T14:07:36.829299"
+  "updated": "2026-12-24T14:09:53.282878"
 }
