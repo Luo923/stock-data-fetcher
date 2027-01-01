@@ -161,7 +161,7 @@
     },
     "011369": {
       "name": "华商均衡成长混合A",
-      "rows": 1363,
+      "rows": 1364,
       "csv": "data/fund_011369.csv",
       "holdings": "data/fund_holdings/011369.json",
       "holdings_count": 10
@@ -182,7 +182,7 @@
     },
     "019244": {
       "name": "汇丰晋信龙腾混合C",
-      "rows": 758,
+      "rows": 759,
       "csv": "data/fund_019244.csv",
       "holdings": "data/fund_holdings/019244.json",
       "holdings_count": 10
@@ -212,5 +212,5 @@
       "holdings_count": 10
     }
   },
-  "updated": "2026-12-31T14:45:53.458231"
+  "updated": "2027-01-01T15:12:29.935582"
 }
